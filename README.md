@@ -4,6 +4,8 @@
 
 **Authors:** Ahmet Ünlüyurt and Faruk Yiğit Önsoy
 
+**My contribution (Faruk Yiğit Önsoy):** I was responsible for the Turkish-language sentiment analysis and the machine-learning approach, including feature engineering, Random Forest modeling, hyperparameter tuning and evaluation. This repository highlights my work on that research pipeline.
+
 ## Project summary
 
 This project investigates whether financial disclosures published on Türkiye's Public Disclosure Platform (KAP) contain useful signals for predicting short-term movements in banking stocks. It combines Turkish-language financial text analysis with historical market and macroeconomic features, then evaluates machine-learning models over three-day and seven-day prediction horizons.
@@ -30,8 +32,6 @@ The research addresses a practical question: **Can structured market indicators 
 4. **Assemble modeling data:** Join disclosure sentiment, numerical predictors and movement labels.
 5. **Train and tune:** Fit class-weighted Random Forest classifiers with randomized hyperparameter search across five folds.
 6. **Evaluate:** Compare accuracy, macro precision, macro recall, macro F1 and feature importance across the horizons.
-
-An additional exploratory approach investigated OpenAI-based announcement summarization and prediction; it did not produce a working predictive model. The Random Forest pipeline is the completed empirical approach.
 
 ## Results
 
@@ -63,7 +63,7 @@ The seven-day model achieved higher average accuracy in these saved results. The
 | [Cross-validation datasets](DATASETS/K-Fold%20Cross%20Validation%20DataSets) | Model-ready train/test fold spreadsheets |
 | [Model outputs](DATASETS/Random%20Forest%20Outputs) | Saved evaluation metrics, predictions and feature-importance plots |
 | [Executive summary](docs/Executive-Summary.docx) | Original research overview |
-| [Final report](docs/Final-Report.docx) | Full academic project report |
+| Final report | Full academic project report available on request |
 
 ## Running the notebooks
 
