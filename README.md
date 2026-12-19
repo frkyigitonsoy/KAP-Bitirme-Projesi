@@ -63,7 +63,7 @@ The seven-day model achieved higher average accuracy in these saved results. The
 | [Cross-validation datasets](DATASETS/K-Fold%20Cross%20Validation%20DataSets) | Model-ready train/test fold spreadsheets |
 | [Model outputs](DATASETS/Random%20Forest%20Outputs) | Saved evaluation metrics, predictions and feature-importance plots |
 | [Executive summary](docs/Executive-Summary.docx) | Original research overview |
-| Final report | Full academic project report available on request |
+| [Final report](docs/Final-Report.docx) | Original co-authored academic project report; the README focuses on my individual research contribution |
 
 ## Running the notebooks
 
